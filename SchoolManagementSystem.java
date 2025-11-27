@@ -714,8 +714,8 @@ public class SchoolManagementSystem {
         students.add(new HigherSecondaryStudent(1002, "Wadea", 102, "B", 502));
 
         List<Department> departments = new ArrayList<>();
-        departments.add(new Department(1, "OOP", "Dr. ABDUL LATIF", Arrays.asList("Mahmoud", "Wadea")));
-        departments.add(new Department(2, "Math", "Dr. IZHAR", Arrays.asList("Dr. BASSAM")));
+        departments.add(new Department(1, "OOP", "Dr. Ahmed", Arrays.asList("Mahmoud", "Wadea")));
+        departments.add(new Department(2, "Math", "Dr. Faisal", Arrays.asList("Dr. BASSAM")));
 
         List<Classroom> classrooms = new ArrayList<>();
         classrooms.add(new Classroom(101, "Class 5", 1, 30));
